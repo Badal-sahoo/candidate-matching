@@ -1,0 +1,203 @@
+/* ===============================
+   Global Reset & Variables
+================================ */
+:root {
+  --primary: #2563eb;        /* Blue-600 */
+  --primary-dark: #1e40af;   /* Blue-800 */
+  --secondary: #16a34a;      /* Green-600 */
+  --bg-light: #f8fafc;       /* Slate-50 */
+  --bg-white: #ffffff;
+  --text-dark: #0f172a;      /* Slate-900 */
+  --text-muted: #64748b;     /* Slate-500 */
+  --border: #e2e8f0;         /* Slate-200 */
+  --radius: 10px;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+}
+
+/* ===============================
+   Layout
+================================ */
+.match-container {
+  
+  margin: 40px auto;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+@media (max-width: 900px) {
+  .match-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===============================
+   Form Section
+================================ */
+.match-form {
+  background: var(--bg-white);
+  border-radius: var(--radius);
+  padding: 32px;
+  box-shadow: var(--shadow-md);
+}
+
+.match-form h1 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.match-form h2 {
+  margin-top: 28px;
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.match-form h3 {
+  margin-top: 24px;
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: var(--text-muted);
+}
+
+/* ===============================
+   Inputs
+================================ */
+.match-form input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.match-form input::placeholder {
+  color: #94a3b8;
+}
+
+.match-form input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* ===============================
+   Buttons
+================================ */
+.match-form button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 14px;
+  background-color: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.match-form button:hover {
+  background-color: var(--primary-dark);
+}
+
+.match-form button:active {
+  transform: translateY(1px);
+}
+
+/* ===============================
+   Results Section
+================================ */
+.match-result {
+  background: var(--bg-white);
+  border-radius: var(--radius);
+  padding: 32px;
+  box-shadow: var(--shadow-md);
+}
+
+.match-result h2 {
+  margin-top: 0;
+  font-size: 22px;
+  margin-bottom: 16px;
+}
+
+/* ===============================
+   Match List
+================================ */
+.match-result ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.match-result li {
+  background: #f1f5f9;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+/* ===============================
+   Explain Button
+================================ */
+.match-result li button {
+  background-color: var(--secondary);
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.match-result li button:hover {
+  background-color: #15803d;
+}
+
+/* ===============================
+   Explanation Box
+================================ */
+.match-result h3 {
+  margin-top: 24px;
+  font-size: 18px;
+}
+
+.match-result p {
+  background: #ecfeff;
+  border-left: 4px solid var(--primary);
+  padding: 14px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #0f172a;
+}
+
+/* ===============================
+   Upload Component Spacing
+================================ */
+.match-form > * + * {
+  margin-top: 6px;
+}

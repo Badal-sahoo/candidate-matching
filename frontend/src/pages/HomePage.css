@@ -1,0 +1,185 @@
+/* --- GLOBAL RESET & TYPOGRAPHY --- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+  background-color: #f8fafc;
+  color: #334155;
+}
+
+.page-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.hero-section{
+  width: 100vw;
+}
+/* Updated: Wider container to fit the screen better */
+.container {
+  padding: 0 40px;   /* Increased side padding */
+  width: 100%;
+}
+
+/* --- HEADER --- */
+.main-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 20px 0;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between; /* Keeps Logo on left */
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -1px;
+}
+
+/* --- HERO SECTION --- */
+.hero-section {
+  text-align: center;
+  padding: 100px 20px 60px; /* More vertical space */
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+}
+
+.hero-title {
+  font-size: 3.5rem; /* Larger title */
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 25px 0;
+  letter-spacing: -1.5px;
+}
+
+.hero-description {
+  font-size: 1.25rem;
+  color: #64748b;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* --- MAIN CONTENT --- */
+.main-content {
+  flex: 1;
+  padding-bottom: 80px;
+}
+
+.nav-grid {
+  display: grid;
+  /* Updated: Columns are wider now */
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); 
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.nav-card {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+  height: 100%; /* Ensures cards are same height */
+}
+
+.nav-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  border-color: #3b82f6;
+}
+
+.nav-link {
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  text-decoration: none;
+  height: 100%;
+  color: inherit;
+  justify-content: flex-start;
+}
+
+.icon-circle {
+  font-size: 2.5rem;
+  background-color: #eff6ff;
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  margin-bottom: 25px;
+}
+
+.card-text h2 {
+  font-size: 1.5rem;
+  color: #1e293b;
+  margin: 0 0 15px 0;
+  font-weight: 700;
+}
+
+.card-text p {
+  font-size: 1.05rem;
+  color: #64748b;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Pushes the arrow to the bottom of the card */
+.card-arrow {
+  margin-top: auto; 
+  padding-top: 30px;
+  font-size: 1.5rem;
+  color: #3b82f6;
+  font-weight: bold;
+}
+
+/* --- FOOTER --- */
+.main-footer {
+  background-color: #ffffff;
+  border-top: 1px solid #e2e8f0;
+  padding: 40px 0;
+  margin-top: auto;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.95rem;
+  color: #94a3b8;
+}
+
+.footer-links {
+  display: flex;
+  gap: 30px;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  
+  .nav-grid {
+    grid-template-columns: 1fr; /* Stack cards on mobile */
+  }
+  
+  .container {
+    padding: 0 20px;
+  }
+  
+  .footer-content {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+}

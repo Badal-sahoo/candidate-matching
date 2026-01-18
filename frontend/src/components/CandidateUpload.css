@@ -1,0 +1,53 @@
+/* Container: Looks like a drag-and-drop zone */
+.upload-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8fafc; /* Light gray background */
+  border: 2px dashed #cbd5e1; /* Dashed border suggests 'upload' */
+  border-radius: 12px;
+  padding: 2.5rem;
+  max-width: 450px;
+  margin: 2rem auto;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Hover Effect: Highlights when user mouses over */
+.upload-card:hover {
+  border-color: #3b82f6;
+  background-color: #eff6ff;
+}
+
+/* Typography for the header */
+.upload-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+/* Styling the Input */
+.file-input {
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+/* THE MAGIC: Styles the actual 'Choose File' button inside the input */
+.file-input::file-selector-button {
+  margin-right: 12px;
+  border: none;
+  background-color: #3b82f6; /* Primary Blue */
+  padding: 10px 20px;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.file-input::file-selector-button:hover {
+  background-color: #2563eb; /* Darker Blue on hover */
+}

@@ -1,0 +1,182 @@
+:root {
+  --primary: #2563eb;
+  --primary-dark: #1e40af;
+  --danger: #dc2626;
+  --bg: #f1f5f9;
+  --white: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e5e7eb;
+}
+
+/* FULL PAGE */
+.job-page {
+width: 100vw;
+  min-height: 100vh;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.job-header {
+  padding: 24px 40px;
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+}
+
+.job-header h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+.job-header p {
+  margin: 4px 0 0;
+  color: var(--muted);
+}
+
+/* BODY */
+.job-body {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+/* LEFT PANEL */
+.job-form-panel {
+  width: 45%;
+  min-width: 420px;
+  background: var(--white);
+  padding: 32px 36px;
+  border-right: 1px solid var(--border);
+  overflow-y: auto;
+}
+
+.job-form-panel h2 {
+  margin-bottom: 20px;
+}
+
+/* FORM */
+.job-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.job-form input {
+  padding: 14px 16px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+}
+
+.job-form input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.salary-group {
+  grid-column: span 2;
+  display: flex;
+  gap: 12px;
+}
+
+.job-form button {
+  grid-column: span 2;
+  margin-top: 8px;
+  padding: 14px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.job-form button:hover {
+  background: var(--primary-dark);
+}
+
+.error {
+  grid-column: span 2;
+  color: var(--danger);
+  font-size: 14px;
+}
+
+/* RIGHT PANEL */
+.job-list-panel {
+  flex: 1;
+  padding: 32px 40px;
+  overflow-y: auto;
+}
+
+/* LIST HEADER */
+.job-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.job-list-header span {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* JOB ITEM */
+.job-card {
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.job-card h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.job-card p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* ACTIONS */
+.job-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.job-actions button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  font-size: 13px;
+  cursor: pointer;
+  color: white;
+}
+
+.edit-btn {
+  background: #16a34a;
+}
+
+.delete-btn {
+  background: var(--danger);
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+  .job-body {
+    flex-direction: column;
+  }
+
+  .job-form-panel {
+    width: 100%;
+    min-width: unset;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+}
